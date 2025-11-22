@@ -6,11 +6,12 @@ const Home: React.FC = () => {
     <div className="min-h-screen flex flex-col items-center justify-center bg-gray-50 px-6">
       <div className="max-w-2xl text-center">
         <h1 className="text-4xl font-bold text-gray-800 mb-4">
-          Welcome to Sales Tracker
+          Welcome to the SaaS Subscription Kit
         </h1>
 
         <p className="text-lg text-gray-600 mb-8">
-          Track your sales, manage subscriptions, and grow your business.
+          A complete starter kit to manage subscriptions, authentication,
+          billing, and user access for your SaaS product.
         </p>
 
         <div className="flex gap-4 justify-center">
