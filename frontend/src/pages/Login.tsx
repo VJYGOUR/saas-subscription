@@ -58,7 +58,7 @@ const Login = () => {
           {/* Header */}
           <div className="text-center">
             <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500 mb-2">
-              LogTaskr
+              Saas subscription
             </h1>
             <h2 className="text-2xl font-semibold text-white mb-1">
               Welcome Back
@@ -174,8 +174,8 @@ const Login = () => {
           </div>
 
           <div className="bg-white/5 border border-white/10 rounded-xl p-3 mt-6 text-xs text-gray-400">
-            <span className="text-blue-400">💡</span> Tip: Use LogTaskr to find
-            your dumb work — and start working smarter today.
+            <span className="text-blue-400">💡</span> Tip: Use Saas subscription
+            to find your dumb work — and start working smarter today.
           </div>
         </div>
       </div>

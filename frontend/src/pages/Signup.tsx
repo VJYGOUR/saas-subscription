@@ -84,7 +84,7 @@ const Signup = () => {
           {/* Logo + Header */}
           <div className="text-center">
             <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500 mb-2">
-              LogTaskr
+              Saas subscription
             </h1>
             <h2 className="text-2xl font-semibold text-white mb-1">
               Create Your Account
